@@ -18,11 +18,10 @@
 
 ## About Me
 
-- **Current Role:** Full-Stack & Applied AI Engineer at **Kidbea**, building and operating production ERP, PLM, and Applied AI services (`Python`, `Django`, `FastAPI`, `Next.js`, `PostgreSQL`, `Docker`).
-- **What I Build:** Production backend/frontend platforms, AST-guarded Text-to-SQL & structured LLM document pipelines, demand forecasting workflows, and interactive 3D/AI web apps.
-- **Background:** Previously Software Engineer at **Oreqo** (logistics & fleet ERP) and Software Developer at **10Times**; B.Tech (CSE) & **GATE CS** (2023 & 2024).
-- **Currently Deepening:** LLM Evals, `pgvector` RAG, Tool-Calling Agents, LLMOps — while building toward **Robotics, Edge IoT & Physical AI**.
-- **Writing:** Engineering deep dives on Git, GPG security, AWS/Linux, local LLMs, and system design at [rajkumaryd.in/blog](https://www.rajkumaryd.in/blog).
+- **Focus:** Full-Stack & Applied AI Engineer building reliable production web platforms, backend APIs, Applied LLM & ML workflows, and interactive 3D web apps.
+- **What I Build:** End-to-end systems with `Python`, `Django`, `FastAPI`, `Next.js`, `TypeScript`, `PostgreSQL`, and `Docker` — from real-time dashboards and multimodal AI tools to WebGL 3D simulators.
+- **Currently Exploring:** LLM Evals, `pgvector` RAG, Tool-Calling Agents, LLMOps, and **Robotics, Edge IoT & Physical AI**.
+- **Writing:** Engineering notes on Git, GPG security, AWS/Linux, local LLMs, and system design at [rajkumaryd.in/blog](https://www.rajkumaryd.in/blog).
 
 ---
 
@@ -45,17 +44,6 @@
 - **[Expense Tracker](https://expense.rajkumaryd.in/)** & **[Viand Ecommerce](https://viand.vercel.app/)** — Full-stack web applications
 
 </details>
-
----
-
-## Career Timeline
-
-| Period | Role & Organization | Focus |
-|---|---|---|
-| **Oct 2025 – Present** | **Full-Stack & Applied AI Engineer** · Kidbea | Production ERP/PLM & Applied AI — secure AST-guarded Text-to-SQL, hybrid LLM document extraction, forecasting pipelines, marketplace/warehouse integrations, Docker & Grafana observability |
-| **Apr 2025 – Oct 2025** | **Software Engineer** · Oreqo | Logistics & fleet-tracking ERP (`Django` + `React/Vite`) — vehicles, routes, trip sheets, and proof-of-delivery systems |
-| **May 2022 – Apr 2025** | **Career Break — GATE CS & Upskilling** | Full-time GATE Computer Science preparation (2023 & 2024 scorecards), core CS fundamentals (Algorithms, OS, Networks, DBMS), and stack transition into Python, Next.js & Applied AI |
-| **Aug 2019 – May 2022** | **Software Developer 1** · 10Times | Full-stack web & email systems (PHP on Ubuntu), Python scraping, SQL analytics, PRDs, staging/prod releases, and real-time Firebase chat |
 
 ---
 
